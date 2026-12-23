@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 122 | 17 |
+| 123 | 17 |
 
 ---
 
@@ -23,7 +23,7 @@
 - [expression parsing](#expression-parsing) (1)
 - [games](#games) (1)
 - [greedy](#greedy) (16)
-- [implementation](#implementation) (78)
+- [implementation](#implementation) (79)
 - [math](#math) (32)
 - [number theory](#number-theory) (4)
 - [sortings](#sortings) (14)
@@ -187,6 +187,7 @@
 | 451A | [Game With Sticks](https://codeforces.com/contest/451/problem/A) | 900 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/451/A%20-%20Game%20With%20Sticks/solution.java) |
 | 451B | [Sort the Array](https://codeforces.com/contest/451/problem/B) | 1300 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/451/B%20-%20Sort%20the%20Array/solution.java) |
 | 460A | [Vasya and Socks](https://codeforces.com/contest/460/problem/A) | 900 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/460/A%20-%20Vasya%20and%20Socks/solution.java) |
+| 466A | [Cheap Travel](https://codeforces.com/contest/466/problem/A) | 1200 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/466/A%20-%20Cheap%20Travel/solution.java) |
 | 467A | [George and Accommodation](https://codeforces.com/contest/467/problem/A) | 800 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/467/A%20-%20George%20and%20Accommodation/solution.java) |
 | 474A | [Keyboard](https://codeforces.com/contest/474/problem/A) | 900 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/474/A%20-%20Keyboard/solution.java) |
 | 476A | [Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/476/A%20-%20Dreamoon%20and%20Stairs/solution.java) |
