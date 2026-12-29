@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 126 | 17 |
+| 127 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (2)
-- [Uncategorized](#uncategorized) (13)
+- [Uncategorized](#uncategorized) (14)
 - [binary search](#binary-search) (2)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (18)
@@ -54,6 +54,7 @@
 | 2293A | [Sticky Key](https://codeforces.com/contest/2293/problem/A) | Unrated | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/2293/A%20-%20Sticky%20Key/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.java) |
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.java) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.java) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [Java 21](https://github.com/shivamshukla02/Codeforces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.java) |
 
